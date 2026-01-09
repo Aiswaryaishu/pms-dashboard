@@ -1,44 +1,38 @@
 # Project Management System – Frontend Assignment
 
-This is a frontend-only Project Management System built using React and TypeScript.  
-The application focuses on clean UI/UX, reusable components, and structured state management.
+This is a frontend-only Project Management System built with React, TypeScript, and Tailwind CSS.  
+It focuses on clean UI/UX, reusable components, and structured state management.
 
-The system allows users to create projects, manage tasks, assign users, and set reminders through an intuitive dashboard and detail views.
-
----
+The system allows users to create projects, manage tasks, assign users, and set reminders through a dashboard and project detail views.
 
 ## Objective
 
-Design and develop a Project Management System UI that allows users to:
+Build a Project Management System UI that allows users to:
 - View overall project statistics on a dashboard
 - Create and manage projects
 - Track task completion
 - Manage assignees and reminders
 
-The primary focus is on UI quality, component structure, and state management.
-
----
+The primary focus is UI quality, component structure, and state management.
 
 ## Features
 
 ### Dashboard
-- Displays all projects using card-based layout
+- Displays projects in a card-based layout
 - Each project card shows:
-  - Project name (clickable)
+  - Project name (clickable, navigates to Project Details)
   - Completion percentage with progress bar
-  - Total number of tasks
+  - Total tasks
   - Due date
-  - Assignees (initials / avatar group)
-  - Project status
-  - Priority
+  - Assignees (avatar/initial group, 3 + +N behavior)
+  - Status (Planned / In Progress / Completed / On Hold)
+  - Priority (Low / Medium / High)
 - Color-coded status and priority
-- Responsive layout with hover effects
+- Hover effects and responsive layout
 
----
-
-### Create & Edit Project
-- Project creation handled via modal form
-- Same form reused for editing projects
+### Create and Edit Project
+- Project creation is handled through a modal form
+- The same form is reused for editing projects
 
 Form fields:
 - Project name
@@ -55,70 +49,44 @@ Validation:
 - End date must be after start date
 - At least one assignee is required
 
----
-
 ### Reminder Management
 - Multiple reminders per project
-- Each reminder contains:
+- Each reminder includes:
   - Reminder date
   - Description
-- Reminders can be added or removed before saving
-- Displayed in project details page
+- Reminders can be added/removed before saving
+- Reminders are displayed in Project Details
 - Sorted by upcoming date
 - Upcoming reminders are highlighted
 
----
-
-### Project Details Page
-Project summary:
+### Project Details
+Project summary includes:
 - Project name and description
 - Status and priority
 - Start and end dates
-- Assignees list
+- Assignees
 
-Tasks section:
+Tasks section includes:
 - List of tasks
 - Task status (Todo / In Progress / Done)
-- Automatic completion percentage update
+- Completion percentage updates automatically
 
-Reminders section:
+Reminders section includes:
 - List of reminders
-- Upcoming reminders visually highlighted
+- Upcoming reminders highlighted
 
----
-
-### Task Management
-- Tasks belong to a project
-- Each task includes:
-  - Task name
-  - Description
-  - Assigned user
-  - Status
-- Task completion directly affects project completion percentage
-
----
-
-## State Management
-- Centralized state using React Context and Reducer
-- Supported actions:
+### State Management
+- Centralized state with React Context + Reducer
+- Typed actions include:
   - Initialize projects
-  - Create or update project
+  - Create/update project
   - Add task to project
-- Fully typed using TypeScript interfaces
 
----
-
-## UI / UX
-- Clean and modern interface
-- Consistent spacing and typography
+### UI/UX
+- Modern, consistent design system
 - Reusable UI components
-- Proper empty states for:
-  - No projects
-  - No tasks
-  - No reminders
-- Responsive across screen sizes
-
----
+- Empty states for no projects, no tasks, and no reminders
+- Responsive across devices
 
 ## Tech Stack
 - React
@@ -127,9 +95,7 @@ Reminders section:
 - React Router
 - Vite
 
----
-
-## How to Run the Project
+## Getting Started
 
 Install dependencies:
 ```bash
